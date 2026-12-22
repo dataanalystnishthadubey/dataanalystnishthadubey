@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Nishtha Dubey
 
-<!--
-**dataanalystnishthadubey/dataanalystnishthadubey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst
 
-Here are some ideas to get you started:
+I have **2 years of combined experience across professional work and hands-on
+projects**. I use SQL, SQLite, Excel, and Power BI to explore data, answer
+questions, and communicate findings.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+
+- **Querying:** SQL, SQLite
+- **Data analysis:** Excel
+- **Visualization and reporting:** Power BI
+
+### Projects
+
+- [SQL Basic Questions](https://github.com/dataanalystnishthadubey/sql-basic-questions)
+  — beginner SQL practice questions with a sample student database schema and
+  demo data.
+- [SQL-Lite-Day-1](https://github.com/dataanalystnishthadubey/SQL-Lite-Day-1)
+  — SQLite practice questions and solutions.
+
+### Currently
+
+- Practicing SQL and building out my data-analysis portfolio.
+- Interested in projects involving data analysis, reporting, and visualization.
+
+### Contact
+
+You can reach me here on [GitHub](https://github.com/dataanalystnishthadubey).
