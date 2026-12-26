@@ -11,6 +11,9 @@ questions, and communicate findings.
 - **Querying:** SQL, SQLite
 - **Data analysis:** Excel
 - **Visualization and reporting:** Power BI
+- **AI-assisted analysis:** GitHub Copilot, ChatGPT
+- **Prompt engineering:** Designing clear prompts for data exploration,
+  SQL drafting, analysis summaries, and documentation
 
 ### Projects
 
