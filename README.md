@@ -30,4 +30,4 @@ questions, and communicate findings.
 
 ### Contact
 
-You can reach me here on (nishtha.dubey.work@gmail.com)
+You can reach me here on nishtha.dubey.work@gmail.com
